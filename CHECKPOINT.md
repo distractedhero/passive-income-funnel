@@ -1,6 +1,5 @@
-# Checkpoint 2026-12-25
-Loop: passive-income-funnel. Phase: interview. Next_action: observe_runtime_queue.
-Verified this cycle: run-once executed; landing GET 200; POST /subscribe -> 200 /landing/thank-you.html; subscriber recorded; verify.sh OK. Fixed redirect bug (/thank-you.html -> /landing/thank-you.html).
-Revenue verified: $0/day (no affiliate dashboard, no hosting, no traffic). Goal NOT complete.
-Next safe action: link a goal_ledger, then external_posting_prep only (no external_posting without Rony approval).
-Blocker/wait: external wait for free hosting + affiliate account + traffic source; none chosen yet, $0 spent.
+# Checkpoint 2026-12-25 (cycle 3)
+Loop: passive-income-funnel. Goal ledger: passive-income-funnel, gate ready:false.
+Verified: 10 posts linked, .nojekyll, checklist.md, loop run-once, checkpoint applied.
+Revenue verified: $0/day. Goal NOT complete.
+Next: deploy to Cloudflare/GitHub Pages + Amazon Associates signup — needs Rony account/approval. No external_posting, $0 spent.
